@@ -18,10 +18,10 @@
     "mint:invite": "bun scripts/mint-invite.ts"
   },
   "dependencies": {
-    "@noble/hashes": "2.4.0",
+    "@noble/hashes": "2.5.1",
     "@privance/core": "workspace:*",
     "drizzle-orm": "0.45.4",
-    "hash-wasm": "4.12.0",
+    "hash-wasm": "4.13.0",
     "hono": "4.13.14",
     "pino": "10.4.0",
     "postgres": "3.4.9"
